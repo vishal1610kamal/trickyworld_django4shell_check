@@ -1,0 +1,116 @@
+{
+ "run": {
+  "search": "3 December 2026, 07:33-07:35 UTC, GitHub code search API (signed in)",
+  "exposure": "3 December 2026, 07:54-08:12 UTC, GitHub git trees and blobs API; files scanned in a temporary folder",
+  "tool": "d4scheck 1.0.0 (python3 -m d4scheck census search / exposure)",
+  "note": "Counts only. Repository names are not published so the results can't serve as a target list."
+ },
+ "search": {
+  "queries": [
+   {
+    "query": "RasterField filename:models.py language:Python",
+    "items": 251,
+    "total_count_first_page": 251,
+    "total_count_last_page": 251
+   },
+   {
+    "query": "\"models.RasterField\" language:Python",
+    "items": 167,
+    "total_count_first_page": 167,
+    "total_count_last_page": 167
+   },
+   {
+    "query": "\"fields.RasterField\" language:Python",
+    "items": 334,
+    "total_count_first_page": 334,
+    "total_count_last_page": 334
+   }
+  ],
+  "result_items": 752,
+  "unique_files": 507,
+  "vendored_files": 375,
+  "vendored_repos": 132,
+  "own_code_files": 132,
+  "own_code_repos": 67,
+  "own_code_repos_that_are_forks": 0,
+  "own_code_repo_kinds": {
+   "models_and_migrations": 30,
+   "models_only": 15,
+   "migrations_only": 13,
+   "other_files": 9
+  }
+ },
+ "exposure": {
+  "repos_given": 67,
+  "repos_scanned": 67,
+  "errors": 0,
+  "with_raster_model_found": 30,
+  "exposed": 8,
+  "review": 2,
+  "hidden": 4,
+  "no_route": 53,
+  "exposed_by_route_kind": {
+   "admin": 7,
+   "serializer": 1
+  },
+  "repos_with_editable_false": 1,
+  "django_state": {
+   "fixed": 0,
+   "unfixed": 48,
+   "unknown": 19
+  },
+  "django_series": {
+   "1.10": 2,
+   "1.9": 1,
+   "2.0": 1,
+   "2.1": 1,
+   "2.2": 9,
+   "3.1": 3,
+   "4.0": 1,
+   "4.2": 8,
+   "5.0": 2,
+   "5.1": 6,
+   "5.2": 13,
+   "6.0": 1,
+   "unknown": 19
+  },
+  "among_repos_with_a_raster_field": {
+   "django_state": {
+    "fixed": 0,
+    "unfixed": 23,
+    "unknown": 7
+   },
+   "django_series": {
+    "1.10": 2,
+    "1.9": 1,
+    "2.2": 2,
+    "3.1": 2,
+    "4.2": 4,
+    "5.0": 1,
+    "5.1": 3,
+    "5.2": 8,
+    "unknown": 7
+   },
+   "editable_false": 1
+  },
+  "archived": 0,
+  "last_push_year": {
+   "2016": 2,
+   "2017": 2,
+   "2018": 1,
+   "2019": 1,
+   "2020": 1,
+   "2021": 3,
+   "2022": 9,
+   "2023": 4,
+   "2024": 8,
+   "2025": 10,
+   "2026": 26
+  }
+ },
+ "also_measured": {
+  "code_search_total_count_models.PointField": 7472,
+  "code_search_total_count_models.RasterField": 167,
+  "query_form": "\"models.<Field>\" language:Python, 3 December 2026; totals as GitHub reports them"
+ }
+}

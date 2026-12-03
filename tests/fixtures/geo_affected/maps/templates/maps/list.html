@@ -1,0 +1,5 @@
+{% for e in items %}
+<a href="{{ e.url }}"
+   title="{{ e.description|truncatechars_html:40 }}">{{ e.name }}</a>
+<p>{{ e.description|truncatechars_html:80 }}</p>
+{% endfor %}

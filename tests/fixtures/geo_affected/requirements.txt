@@ -1,0 +1,5 @@
+# production requirements
+Django==4.2.11  # LTS
+django-filter==23.5
+djangorestframework==3.15.1
+psycopg2-binary==2.9.9

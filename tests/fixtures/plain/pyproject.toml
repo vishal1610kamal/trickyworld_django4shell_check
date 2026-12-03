@@ -1,0 +1,6 @@
+[project]
+name = "blog"
+dependencies = [
+    "Django>=5.2,<6.0",
+    "django-environ>=0.11",
+]

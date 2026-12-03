@@ -1,0 +1,8 @@
+[[package]]
+name = "asgiref"
+version = "3.9.1"
+
+[[package]]
+name = "django"
+version = "5.2.20"
+description = "A high-level Python web framework"
